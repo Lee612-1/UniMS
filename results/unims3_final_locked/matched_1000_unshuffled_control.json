@@ -1,0 +1,25 @@
+{
+  "source_archive": "official_test_17556_known_512d.pt.gz[:1000]",
+  "ckpt_sha256": "70c1790dcc541ebd80e690fc1cc303cc1488a2ac9dff86e2d393904cb3efd7a2",
+  "n": 1000,
+  "arms": {
+    "1_ar_logp_only": {
+      "top1_acc": 0.398,
+      "top10_acc": 0.526,
+      "raw_hit_any": 0.541,
+      "top1_tanimoto": 0.5741025654605763
+    },
+    "5_full_unified_5signal": {
+      "top1_acc": 0.43,
+      "top10_acc": 0.533,
+      "raw_hit_any": 0.541,
+      "top1_tanimoto": 0.5925467594492272
+    },
+    "6_unified_isomer_ranker": {
+      "top1_acc": 0.456,
+      "top10_acc": 0.532,
+      "raw_hit_any": 0.541,
+      "top1_tanimoto": 0.6063188781602191
+    }
+  }
+}

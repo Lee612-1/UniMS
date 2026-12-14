@@ -1,0 +1,173 @@
+{
+  "folds": [
+    {
+      "best_epoch": 4,
+      "metrics": {
+        "AR-Only": {
+          "raw_hit_any": 0.19734659790992737,
+          "raw_hit_conversion": 0.35294117647058826,
+          "top10_acc": 0.13681592047214508,
+          "top1_acc": 0.06965173780918121,
+          "top1_tanimoto": 0.3300304114818573
+        },
+        "Linear 4-Signal Fusion": {
+          "raw_hit_any": 0.19734659790992737,
+          "raw_hit_conversion": 0.40336134453781514,
+          "top10_acc": 0.145936980843544,
+          "top1_acc": 0.07960198819637299,
+          "top1_tanimoto": 0.3425721526145935
+        },
+        "UnifiedIsomerRanker": {
+          "raw_hit_any": 0.19734659790992737,
+          "raw_hit_conversion": 0.4831932773109244,
+          "top10_acc": 0.15920397639274597,
+          "top1_acc": 0.09535655379295349,
+          "top1_tanimoto": 0.3683549761772156
+        }
+      },
+      "n_train": 4800,
+      "n_val": 1206,
+      "objective": 0.3352554336190224
+    },
+    {
+      "best_epoch": 13,
+      "metrics": {
+        "AR-Only": {
+          "raw_hit_any": 0.16209475696086884,
+          "raw_hit_conversion": 0.2923076923076923,
+          "top10_acc": 0.11554447561502457,
+          "top1_acc": 0.04738154634833336,
+          "top1_tanimoto": 0.3190670311450958
+        },
+        "Linear 4-Signal Fusion": {
+          "raw_hit_any": 0.16209475696086884,
+          "raw_hit_conversion": 0.3333333333333333,
+          "top10_acc": 0.1255195289850235,
+          "top1_acc": 0.05403158813714981,
+          "top1_tanimoto": 0.3379344344139099
+        },
+        "UnifiedIsomerRanker": {
+          "raw_hit_any": 0.16209475696086884,
+          "raw_hit_conversion": 0.38461538461538464,
+          "top10_acc": 0.1379883587360382,
+          "top1_acc": 0.06234414130449295,
+          "top1_tanimoto": 0.3607911765575409
+        }
+      },
+      "n_train": 4803,
+      "n_val": 1203,
+      "objective": 0.29103565514087676
+    },
+    {
+      "best_epoch": 8,
+      "metrics": {
+        "AR-Only": {
+          "raw_hit_any": 0.18964077532291412,
+          "raw_hit_conversion": 0.3303964757709251,
+          "top10_acc": 0.13784460723400116,
+          "top1_acc": 0.06265664100646973,
+          "top1_tanimoto": 0.3344741463661194
+        },
+        "Linear 4-Signal Fusion": {
+          "raw_hit_any": 0.18964077532291412,
+          "raw_hit_conversion": 0.3700440528634361,
+          "top10_acc": 0.15121136605739594,
+          "top1_acc": 0.07017543911933899,
+          "top1_tanimoto": 0.3491429090499878
+        },
+        "UnifiedIsomerRanker": {
+          "raw_hit_any": 0.18964077532291412,
+          "raw_hit_conversion": 0.44052863436123346,
+          "top10_acc": 0.15455305576324463,
+          "top1_acc": 0.08354219049215317,
+          "top1_tanimoto": 0.3708198070526123
+        }
+      },
+      "n_train": 4809,
+      "n_val": 1197,
+      "objective": 0.32304566353559494
+    },
+    {
+      "best_epoch": 9,
+      "metrics": {
+        "AR-Only": {
+          "raw_hit_any": 0.15391014516353607,
+          "raw_hit_conversion": 0.31891891891891894,
+          "top10_acc": 0.10399334132671356,
+          "top1_acc": 0.0490848571062088,
+          "top1_tanimoto": 0.3188473880290985
+        },
+        "Linear 4-Signal Fusion": {
+          "raw_hit_any": 0.15391014516353607,
+          "raw_hit_conversion": 0.34594594594594597,
+          "top10_acc": 0.11314475536346436,
+          "top1_acc": 0.053244590759277344,
+          "top1_tanimoto": 0.33686092495918274
+        },
+        "UnifiedIsomerRanker": {
+          "raw_hit_any": 0.15391014516353607,
+          "raw_hit_conversion": 0.4810810810810811,
+          "top10_acc": 0.1173044890165329,
+          "top1_acc": 0.07404325902462006,
+          "top1_tanimoto": 0.36183205246925354
+        }
+      },
+      "n_train": 4804,
+      "n_val": 1202,
+      "objective": 0.29601585641503336
+    },
+    {
+      "best_epoch": 8,
+      "metrics": {
+        "AR-Only": {
+          "raw_hit_any": 0.17111852765083313,
+          "raw_hit_conversion": 0.2634146341463415,
+          "top10_acc": 0.11435726284980774,
+          "top1_acc": 0.045075125992298126,
+          "top1_tanimoto": 0.3133845627307892
+        },
+        "Linear 4-Signal Fusion": {
+          "raw_hit_any": 0.17111852765083313,
+          "raw_hit_conversion": 0.35121951219512193,
+          "top10_acc": 0.1260434091091156,
+          "top1_acc": 0.060100167989730835,
+          "top1_tanimoto": 0.3304796814918518
+        },
+        "UnifiedIsomerRanker": {
+          "raw_hit_any": 0.17111852765083313,
+          "raw_hit_conversion": 0.43414634146341463,
+          "top10_acc": 0.13522537052631378,
+          "top1_acc": 0.07429048418998718,
+          "top1_tanimoto": 0.35662493109703064
+        }
+      },
+      "n_train": 4808,
+      "n_val": 1198,
+      "objective": 0.29993182942271235
+    }
+  ],
+  "metrics": {
+    "AR-Only": {
+      "raw_hit_any": 0.17482517288995908,
+      "raw_hit_conversion": 0.3133333315828017,
+      "top10_acc": 0.12171162109260078,
+      "top1_acc": 0.05477855386615018,
+      "top1_tanimoto": 0.3231616940521773
+    },
+    "Linear 4-Signal Fusion": {
+      "raw_hit_any": 0.17482517288995908,
+      "raw_hit_conversion": 0.36285714522044676,
+      "top10_acc": 0.13236763195081666,
+      "top1_acc": 0.0634365631475216,
+      "top1_tanimoto": 0.3393977177845729
+    },
+    "UnifiedIsomerRanker": {
+      "raw_hit_any": 0.17482517288995908,
+      "raw_hit_conversion": 0.4457142956861023,
+      "top10_acc": 0.14085913894873558,
+      "top1_acc": 0.07792207880284918,
+      "top1_tanimoto": 0.3636859790597246
+    }
+  },
+  "selected_fold": 1
+}

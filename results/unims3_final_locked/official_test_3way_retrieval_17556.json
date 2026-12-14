@@ -1,0 +1,177 @@
+{
+  "ckpt": "UniMS3_Final_Locked.pt",
+  "confirm_3k": {
+    "formula_bidirectional": {
+      "hit@1": 0.41114149008885853,
+      "hit@20": 0.8348712690817954,
+      "hit@5": 0.6776600592390066,
+      "n_queries": 17556.0,
+      "random_hit@1": 0.03170956882679781,
+      "random_hit@20": 0.2768139444464308,
+      "random_hit@5": 0.11380055925512522,
+      "true_in_pool_rate": 1.0
+    },
+    "formula_direct_maxsim": {
+      "hit@1": 0.37263613579403054,
+      "hit@20": 0.818295739348371,
+      "hit@5": 0.631578947368421,
+      "n_queries": 17556.0,
+      "random_hit@1": 0.03170956882679781,
+      "random_hit@20": 0.2768139444464308,
+      "random_hit@5": 0.11380055925512522,
+      "true_in_pool_rate": 1.0
+    },
+    "formula_sim_only_topk": {
+      "hit@1": 0.30052403736614264,
+      "hit@20": 0.7679995443153338,
+      "hit@5": 0.5612895876053771,
+      "n_queries": 17556.0,
+      "random_hit@1": 0.03170956882679781,
+      "random_hit@20": 0.2768139444464308,
+      "random_hit@5": 0.11380055925512522,
+      "true_in_pool_rate": 1.0
+    },
+    "formula_unified_3way": {
+      "hit@1": 0.4393939393939394,
+      "hit@20": 0.8378901799954431,
+      "hit@5": 0.6942925495557074,
+      "n_queries": 17556.0,
+      "random_hit@1": 0.03170956882679781,
+      "random_hit@20": 0.2768139444464308,
+      "random_hit@5": 0.11380055925512522,
+      "true_in_pool_rate": 1.0
+    },
+    "mass_bidirectional": {
+      "hit@1": 0.5648211437685122,
+      "hit@20": 0.867053998632946,
+      "hit@5": 0.7705058099794941,
+      "n_queries": 17556.0,
+      "random_hit@1": 0.003978093524351294,
+      "random_hit@20": 0.07956187048702587,
+      "random_hit@5": 0.019890467621756468,
+      "true_in_pool_rate": 1.0
+    },
+    "mass_direct_maxsim": {
+      "hit@1": 0.5185691501480976,
+      "hit@20": 0.8606744133059923,
+      "hit@5": 0.7365573023467761,
+      "n_queries": 17556.0,
+      "random_hit@1": 0.003978093524351294,
+      "random_hit@20": 0.07956187048702587,
+      "random_hit@5": 0.019890467621756468,
+      "true_in_pool_rate": 1.0
+    },
+    "mass_sim_only_topk": {
+      "hit@1": 0.40806561859193435,
+      "hit@20": 0.8109478241057189,
+      "hit@5": 0.6266233766233766,
+      "n_queries": 17556.0,
+      "random_hit@1": 0.003978093524351294,
+      "random_hit@20": 0.07956187048702587,
+      "random_hit@5": 0.019890467621756468,
+      "true_in_pool_rate": 1.0
+    },
+    "mass_unified_3way": {
+      "hit@1": 0.5743905217589428,
+      "hit@20": 0.8764524948735475,
+      "hit@5": 0.7738095238095238,
+      "n_queries": 17556.0,
+      "random_hit@1": 0.003978093524351294,
+      "random_hit@20": 0.07956187048702587,
+      "random_hit@5": 0.019890467621756468,
+      "true_in_pool_rate": 1.0
+    }
+  },
+  "confirm_3k_sim_challenge": {
+    "formula_bidirectional": {
+      "hit@1": 0.4976893711070926,
+      "hit@20": 0.9456499899537875,
+      "hit@5": 0.8152501506931886,
+      "n_queries": 9954.0,
+      "random_hit@1": 0.021250418054666667,
+      "random_hit@20": 0.2304546484170152,
+      "random_hit@5": 0.08684615631043735,
+      "true_in_pool_rate": 1.0
+    },
+    "formula_direct_maxsim": {
+      "hit@1": 0.44595137633112314,
+      "hit@20": 0.9348000803697006,
+      "hit@5": 0.7639140044203335,
+      "n_queries": 9954.0,
+      "random_hit@1": 0.021250418054666667,
+      "random_hit@20": 0.2304546484170152,
+      "random_hit@5": 0.08684615631043735,
+      "true_in_pool_rate": 1.0
+    },
+    "formula_sim_only_topk": {
+      "hit@1": 0.3767329716696805,
+      "hit@20": 0.8847699417319671,
+      "hit@5": 0.6891701828410689,
+      "n_queries": 9954.0,
+      "random_hit@1": 0.021250418054666667,
+      "random_hit@20": 0.2304546484170152,
+      "random_hit@5": 0.08684615631043735,
+      "true_in_pool_rate": 1.0
+    },
+    "formula_unified_3way": {
+      "hit@1": 0.5193891902752662,
+      "hit@20": 0.9442435201928873,
+      "hit@5": 0.8288125376732972,
+      "n_queries": 9954.0,
+      "random_hit@1": 0.021250418054666667,
+      "random_hit@20": 0.2304546484170152,
+      "random_hit@5": 0.08684615631043735,
+      "true_in_pool_rate": 1.0
+    },
+    "mass_bidirectional": {
+      "hit@1": 0.7273457906369298,
+      "hit@20": 0.9688567410086397,
+      "hit@5": 0.9191279887482419,
+      "n_queries": 9954.0,
+      "random_hit@1": 0.003941630604403877,
+      "random_hit@20": 0.07883261208807756,
+      "random_hit@5": 0.01970815302201939,
+      "true_in_pool_rate": 1.0
+    },
+    "mass_direct_maxsim": {
+      "hit@1": 0.6690777576853526,
+      "hit@20": 0.9646373317259394,
+      "hit@5": 0.8879847297568817,
+      "n_queries": 9954.0,
+      "random_hit@1": 0.003941630604403877,
+      "random_hit@20": 0.07883261208807756,
+      "random_hit@5": 0.01970815302201939,
+      "true_in_pool_rate": 1.0
+    },
+    "mass_unified_3way": {
+      "hit@1": 0.7367892304601166,
+      "hit@20": 0.9702632107695399,
+      "hit@5": 0.9184247538677919,
+      "n_queries": 9954.0,
+      "random_hit@1": 0.003941630604403877,
+      "random_hit@20": 0.07883261208807756,
+      "random_hit@5": 0.01970815302201939,
+      "true_in_pool_rate": 1.0
+    },
+    "n_queries": 9954
+  },
+  "elapsed_confirm_sec": 2854.961283622775,
+  "eval_fold": "test",
+  "frozen_3way_from_debug": {
+    "form": {
+      "alpha": 0.55,
+      "beta_fp": 0.45
+    },
+    "mass": {
+      "alpha": 0.65,
+      "beta_fp": 0.35
+    }
+  },
+  "frozen_alpha_from_debug": {
+    "form": 0.65,
+    "mass": 0.65
+  },
+  "n_eval_queries": 17556,
+  "topk_rerank": 32,
+  "use_subform_for_formula_pool": true
+}

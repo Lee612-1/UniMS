@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unims"
+version = "1.0.0"
+description = "UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4.0",
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+    "pandas>=2.1.0",
+    "rdkit>=2023.9.1",
+    "tokenizers>=0.19.0",
+    "huggingface-hub>=0.24.0",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+eval = [
+    "myopic-mces>=1.0.0",
+    "pyarrow>=14.0.0",
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["unims_v2*"]

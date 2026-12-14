@@ -1,0 +1,227 @@
+{
+  "all_spectra": true,
+  "ckpt": "UniMS3_Final_Locked.pt",
+  "ckpt_sha256": "70c1790dcc541ebd80e690fc1cc303cc1488a2ac9dff86e2d393904cb3efd7a2",
+  "ckpt_sha256_16": "70c1790dcc541ebd",
+  "confirm_3k_ablation": {
+    "1_ar_logp_only": {
+      "include_refined": false,
+      "metrics": {
+        "mean_unique_valid": 235.30644793802688,
+        "n_queries": 17556.0,
+        "raw_formula_match": 0.5751057553329346,
+        "raw_hit_any": 0.22505126452494872,
+        "raw_validity": 0.6498147891034404,
+        "top10_acc": 0.19155844155844157,
+        "top10_tanimoto": 0.4837186232198274,
+        "top1_acc": 0.09791524265208476,
+        "top1_mces": 12.444976076555024,
+        "top1_tanimoto": 0.36920229397292875
+      },
+      "use_canon_logp": false,
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "2_plus_consensus": {
+      "include_refined": false,
+      "metrics": {
+        "mean_unique_valid": 235.30644793802688,
+        "n_queries": 17556.0,
+        "raw_formula_match": 0.5751057553329346,
+        "raw_hit_any": 0.22505126452494872,
+        "raw_validity": 0.6498147891034404,
+        "top10_acc": 0.1762360446570973,
+        "top10_tanimoto": 0.47146710088536675,
+        "top1_acc": 0.0829915698336751,
+        "top1_tanimoto": 0.35276567926132385
+      },
+      "use_canon_logp": false,
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.3,
+        1.0
+      ]
+    },
+    "3_plus_fp_posterior": {
+      "include_refined": false,
+      "metrics": {
+        "mean_unique_valid": 235.30644793802688,
+        "n_queries": 17556.0,
+        "raw_formula_match": 0.5751057553329346,
+        "raw_hit_any": 0.22505126452494872,
+        "raw_validity": 0.6498147891034404,
+        "top10_acc": 0.16165413533834586,
+        "top10_tanimoto": 0.4558022819910515,
+        "top1_acc": 0.07564365459102301,
+        "top1_mces": 12.765037593984962,
+        "top1_tanimoto": 0.3581768606247569
+      },
+      "use_canon_logp": false,
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.2
+      ]
+    },
+    "4_plus_inverse_maxsim": {
+      "include_refined": false,
+      "metrics": {
+        "mean_unique_valid": 235.30644793802688,
+        "n_queries": 17556.0,
+        "raw_formula_match": 0.5751057553329346,
+        "raw_hit_any": 0.22505126452494872,
+        "raw_validity": 0.6498147891034404,
+        "top10_acc": 0.1922989291410344,
+        "top10_tanimoto": 0.48406116499216584,
+        "top1_acc": 0.09563681932102985,
+        "top1_tanimoto": 0.37625885677460286
+      },
+      "use_canon_logp": false,
+      "weights": [
+        1.5,
+        0.0,
+        1.0,
+        0.0,
+        1.2
+      ]
+    },
+    "5_full_unified_5signal": {
+      "include_refined": false,
+      "metrics": {
+        "mean_unique_valid": 235.30644793802688,
+        "n_queries": 17556.0,
+        "raw_formula_match": 0.5751057553329346,
+        "raw_hit_any": 0.22505126452494872,
+        "raw_validity": 0.6498147891034404,
+        "top10_acc": 0.19765322396901344,
+        "top10_tanimoto": 0.4906206341519153,
+        "top1_acc": 0.10816814764183186,
+        "top1_mces": 12.105661881977671,
+        "top1_tanimoto": 0.38662676300423543
+      },
+      "use_canon_logp": false,
+      "weights": [
+        1.0,
+        0.8,
+        0.8,
+        0.0,
+        1.5
+      ]
+    },
+    "6_unified_isomer_ranker": {
+      "include_refined": false,
+      "metrics": {
+        "mean_unique_valid": 235.30644793802688,
+        "n_queries": 17556.0,
+        "raw_formula_match": 0.5751057553329346,
+        "raw_hit_any": 0.22505126452494872,
+        "raw_validity": 0.6498147891034404,
+        "top10_acc": 0.20352016404647982,
+        "top10_tanimoto": 0.498227583702341,
+        "top1_acc": 0.11893369788106631,
+        "top1_mces": 11.785657325131009,
+        "top1_tanimoto": 0.3981584617517971
+      },
+      "use_canon_logp": false,
+      "weights": []
+    },
+    "full_minus_fp": {
+      "include_refined": false,
+      "metrics": {
+        "mean_unique_valid": 235.30644793802688,
+        "n_queries": 17556.0,
+        "raw_formula_match": 0.5751057553329346,
+        "raw_hit_any": 0.22505126452494872,
+        "raw_validity": 0.6498147891034404,
+        "top10_acc": 0.19958988380041012,
+        "top10_tanimoto": 0.493045117520011,
+        "top1_acc": 0.10799726589200273,
+        "top1_mces": 12.118364092048303,
+        "top1_tanimoto": 0.3855295167850881
+      },
+      "use_canon_logp": false,
+      "weights": [
+        1.0,
+        0.8,
+        0.0,
+        0.0,
+        1.5
+      ]
+    },
+    "full_minus_maxsim": {
+      "include_refined": false,
+      "metrics": {
+        "mean_unique_valid": 235.30644793802688,
+        "n_queries": 17556.0,
+        "raw_formula_match": 0.5751057553329346,
+        "raw_hit_any": 0.22505126452494872,
+        "raw_validity": 0.6498147891034404,
+        "top10_acc": 0.19674185463659147,
+        "top10_tanimoto": 0.48896518803538025,
+        "top1_acc": 0.1057758031442242,
+        "top1_mces": 12.226788562314878,
+        "top1_tanimoto": 0.38095680871328796
+      },
+      "use_canon_logp": false,
+      "weights": [
+        0.0,
+        0.8,
+        0.8,
+        0.0,
+        1.5
+      ]
+    },
+    "full_minus_sim": {
+      "include_refined": false,
+      "metrics": {
+        "mean_unique_valid": 235.30644793802688,
+        "n_queries": 17556.0,
+        "raw_formula_match": 0.5751057553329346,
+        "raw_hit_any": 0.22505126452494872,
+        "raw_validity": 0.6498147891034404,
+        "top10_acc": 0.19355206197311461,
+        "top10_tanimoto": 0.4853823783571675,
+        "top1_acc": 0.09945317840054682,
+        "top1_mces": 12.301862611073137,
+        "top1_tanimoto": 0.3768572867282341
+      },
+      "use_canon_logp": false,
+      "weights": [
+        1.0,
+        0.0,
+        0.8,
+        0.0,
+        1.5
+      ]
+    }
+  },
+  "draws": 512,
+  "elapsed_confirm_sec": 15830.837764744181,
+  "eval_fold": "test",
+  "frozen_weights_from_debug": [
+    1.0,
+    0.8,
+    0.8,
+    0.0,
+    1.5
+  ],
+  "gen_sec": 15845.313565835822,
+  "known_formula": true,
+  "n_confirm_mols": 17556,
+  "post_eval_sec": 2004.1449463320896,
+  "shuffle_spectrum_control": false,
+  "train_bit_rule": {
+    "a": 1.2436452112050427,
+    "b": 10.63806299564105
+  },
+  "unk_form_recall_confirm": 1.0
+}

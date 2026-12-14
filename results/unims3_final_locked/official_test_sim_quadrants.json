@@ -1,0 +1,29 @@
+{
+  "ckpt": "UniMS3_Final_Locked.pt",
+  "ckpt_sha256": "70c1790dcc541ebd80e690fc1cc303cc1488a2ac9dff86e2d393904cb3efd7a2",
+  "elapsed_sec": 42.63080175826326,
+  "mh_noce": {
+    "cosine": 0.2650489398660415,
+    "cosine_no_precursor": 0.2516712901300105,
+    "empty_prediction_rate": 0.0,
+    "js_no_precursor": 0.22176772147394233,
+    "js_similarity": 0.23428665202353247,
+    "n_queries": 4109.0
+  },
+  "mna_all": {
+    "cosine": 0.2789501358161806,
+    "cosine_no_precursor": 0.20256850564074724,
+    "empty_prediction_rate": 0.0,
+    "js_no_precursor": 0.1880798466783353,
+    "js_similarity": 0.25118379433530036,
+    "n_queries": 3490.0
+  },
+  "sim_challenge": {
+    "cosine": 0.5668957672271476,
+    "cosine_no_precursor": 0.5407791633300961,
+    "empty_prediction_rate": 0.0,
+    "js_no_precursor": 0.5144527234306033,
+    "js_similarity": 0.5447175445549425,
+    "n_queries": 9954.0
+  }
+}
