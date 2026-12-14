@@ -22,14 +22,14 @@ All test evaluations below originate from the exact same locked checkpoint (`Uni
 
 ### 1. Database-Free *De Novo* Structure Elucidation (All 17,556 Test Spectra)
 
-| Setting | Method | Top-1 Acc (%) | MCES@1 ↓ | Tanimoto@1 ↑ | Top-10 Acc (%) | Tanimoto@10 ↑ |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Known-F** | FRIGID | 9.05 | 12.60 | 0.39 | 12.23 | 0.43 |
-| **Known-F** | MS-GPT ($B=100$) | 10.22 | 12.09 | 0.39 | 13.21 | 0.45 |
-| **Known-F** | MS-GPT ($B=1000$) | 10.75 | — | — | 15.07 | — |
-| **Known-F** | **UniMS (Full)** | **11.89** | **11.79** | **0.40** | **20.35** | **0.50** |
-| **Unknown-F** | MS-GPT + MIST-CF | 6.83 | 29.34 | 0.25 | 8.58 | 0.32 |
-| **Unknown-F** | **UniMS (Full)** | **7.47** | **17.47** | **0.31** | **12.90** | **0.40** |
+| Setting | Method | Top-1 Acc (%) | MCES@1 ↓ | Tanimoto@1 ↑ | Top-10 Acc (%) | MCES@10 ↓ | Tanimoto@10 ↑ |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Known-F** | FRIGID | 9.05 | 12.60 | 0.39 | 12.23 | 11.41 | 0.43 |
+| **Known-F** | MS-GPT ($B=100$) | 10.22 | 12.09 | 0.39 | 13.21 | 10.55 | 0.45 |
+| **Known-F** | MS-GPT ($B=1000$) | 10.75 | — | — | 15.07 | — | — |
+| **Known-F** | **UniMS (Full)** | **11.89** | **11.79** | **0.40** | **20.35** | **9.75** | **0.50** |
+| **Unknown-F** | MS-GPT + MIST-CF | 6.83 | 29.34 | 0.25 | 8.58 | 22.78 | 0.32 |
+| **Unknown-F** | **UniMS (Full)** | **7.47** | **17.47** | **0.31** | **12.90** | **13.88** | **0.40** |
 
 ### 2. Mass & Formula Retrieval (Hit@1 / Hit@5 / Hit@20, %)
 
