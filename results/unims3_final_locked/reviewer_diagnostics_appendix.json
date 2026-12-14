@@ -1,0 +1,198 @@
+{
+  "diag2_oracle_coverage": {
+    "overall": {
+      "n_spectra": 17556,
+      "n_nonempty_noprec": 17556,
+      "frac_zero_noprec_peaks": 0.0,
+      "oracle_cosine_all": 0.6951,
+      "oracle_cosine_noprec_all": 0.6713,
+      "oracle_cosine_noprec_nonempty": 0.6713,
+      "oracle_tic_coverage_noprec_nonempty": 0.5582
+    },
+    "by_adduct": {
+      "[M+H]+": {
+        "n_spectra": 14066,
+        "n_nonempty_noprec": 14066,
+        "frac_zero_noprec_peaks": 0.0,
+        "oracle_cosine_all": 0.7443,
+        "oracle_cosine_noprec_all": 0.7256,
+        "oracle_cosine_noprec_nonempty": 0.7256,
+        "oracle_tic_coverage_noprec_nonempty": 0.609
+      },
+      "[M+Na]+": {
+        "n_spectra": 3490,
+        "n_nonempty_noprec": 3490,
+        "frac_zero_noprec_peaks": 0.0,
+        "oracle_cosine_all": 0.4969,
+        "oracle_cosine_noprec_all": 0.4522,
+        "oracle_cosine_noprec_nonempty": 0.4522,
+        "oracle_tic_coverage_noprec_nonempty": 0.3535
+      }
+    },
+    "by_precursor_mz": {
+      "<300": {
+        "n_spectra": 187,
+        "n_nonempty_noprec": 187,
+        "frac_zero_noprec_peaks": 0.0,
+        "oracle_cosine_all": 0.949,
+        "oracle_cosine_noprec_all": 0.9431,
+        "oracle_cosine_noprec_nonempty": 0.9431,
+        "oracle_tic_coverage_noprec_nonempty": 0.8609
+      },
+      "300-500": {
+        "n_spectra": 8474,
+        "n_nonempty_noprec": 8474,
+        "frac_zero_noprec_peaks": 0.0,
+        "oracle_cosine_all": 0.866,
+        "oracle_cosine_noprec_all": 0.845,
+        "oracle_cosine_noprec_nonempty": 0.845,
+        "oracle_tic_coverage_noprec_nonempty": 0.7303
+      },
+      "500-700": {
+        "n_spectra": 4964,
+        "n_nonempty_noprec": 4964,
+        "frac_zero_noprec_peaks": 0.0,
+        "oracle_cosine_all": 0.6394,
+        "oracle_cosine_noprec_all": 0.6138,
+        "oracle_cosine_noprec_nonempty": 0.6138,
+        "oracle_tic_coverage_noprec_nonempty": 0.4893
+      },
+      ">=700": {
+        "n_spectra": 3931,
+        "n_nonempty_noprec": 3931,
+        "frac_zero_noprec_peaks": 0.0,
+        "oracle_cosine_all": 0.3852,
+        "oracle_cosine_noprec_all": 0.3565,
+        "oracle_cosine_noprec_nonempty": 0.3565,
+        "oracle_tic_coverage_noprec_nonempty": 0.2597
+      }
+    },
+    "elapsed_sec": 5.5
+  },
+  "diag3_cross_ce_stability": {
+    "n_molecules_low_and_high_ce": 1938,
+    "low_ce_mean_ev": 18.31,
+    "high_ce_mean_ev": 62.71,
+    "adapter_toggle_max_abs_diff": 0.0,
+    "same_mol_low_vs_high_ce_pooled_cos": 0.7122,
+    "diff_mol_pooled_cos": 0.2964,
+    "same_mol_low_vs_high_ce_maxsim": 0.7039,
+    "nearest_mass_diff_mol_maxsim": 0.4403,
+    "cross_ce_self_retrieval_top1": 0.4453,
+    "cross_ce_self_retrieval_top5": 0.6641,
+    "elapsed_sec": 148.7
+  },
+  "diag1_mlp_vs_settransformer": {
+    "mlp_params": 552705,
+    "set_transformer_params": 483842,
+    "val_5fold_cv_pointwise_mlp": {
+      "top1_acc": 0.0784215772616895,
+      "top10_acc": 0.13952713713044926,
+      "top1_tanimoto": 0.36266137955290373,
+      "raw_hit_conversion": 0.44850020254066214
+    },
+    "val_5fold_folds": [
+      {
+        "fold": 0,
+        "n_val": 1206,
+        "best_epoch": 14,
+        "top1_acc": 0.0936981737613678,
+        "top10_acc": 0.15837478637695312,
+        "top1_tanimoto": 0.3673960268497467,
+        "raw_hit_any": 0.19734659790992737,
+        "raw_hit_conversion": 0.47478991596638653
+      },
+      {
+        "fold": 1,
+        "n_val": 1203,
+        "best_epoch": 6,
+        "top1_acc": 0.06650041788816452,
+        "top10_acc": 0.13549458980560303,
+        "top1_tanimoto": 0.3614940345287323,
+        "raw_hit_any": 0.16209475696086884,
+        "raw_hit_conversion": 0.41025641025641024
+      },
+      {
+        "fold": 2,
+        "n_val": 1197,
+        "best_epoch": 7,
+        "top1_acc": 0.0827067643404007,
+        "top10_acc": 0.15622389316558838,
+        "top1_tanimoto": 0.37038755416870117,
+        "raw_hit_any": 0.18964077532291412,
+        "raw_hit_conversion": 0.43612334801762115
+      },
+      {
+        "fold": 3,
+        "n_val": 1202,
+        "best_epoch": 6,
+        "top1_acc": 0.07570715248584747,
+        "top10_acc": 0.11564059555530548,
+        "top1_tanimoto": 0.3583768606185913,
+        "raw_hit_any": 0.15391014516353607,
+        "raw_hit_conversion": 0.4918918918918919
+      },
+      {
+        "fold": 4,
+        "n_val": 1198,
+        "best_epoch": 11,
+        "top1_acc": 0.07345575839281082,
+        "top10_acc": 0.13188648223876953,
+        "top1_tanimoto": 0.35564643144607544,
+        "raw_hit_any": 0.17111852765083313,
+        "raw_hit_conversion": 0.4292682926829268
+      }
+    ],
+    "test_17556": {
+      "known_f": {
+        "n_queries": 17556,
+        "ar_only": {
+          "top1_acc": 0.09791523963212967,
+          "top10_acc": 0.19155843555927277,
+          "top1_tanimoto": 0.36920225620269775,
+          "raw_hit_any": 0.22505126893520355,
+          "raw_hit_conversion": 0.43507972665148065
+        },
+        "pointwise_mlp_fold1": {
+          "top1_acc": 0.12081339955329895,
+          "top10_acc": 0.20289359986782074,
+          "top1_tanimoto": 0.3987897038459778,
+          "raw_hit_any": 0.22505126893520355,
+          "raw_hit_conversion": 0.5368261199696279
+        },
+        "set_transformer_fold1": {
+          "top1_acc": 0.11893370002508163,
+          "top10_acc": 0.20352016389369965,
+          "top1_tanimoto": 0.398158460855484,
+          "raw_hit_any": 0.22505126893520355,
+          "raw_hit_conversion": 0.5284738041002278
+        }
+      },
+      "unknown_f": {
+        "n_queries": 17556,
+        "ar_only": {
+          "top1_acc": 0.06106174364686012,
+          "top10_acc": 0.12326270341873169,
+          "top1_tanimoto": 0.2949170768260956,
+          "raw_hit_any": 0.14467987418174744,
+          "raw_hit_conversion": 0.4220472440944882
+        },
+        "pointwise_mlp_fold1": {
+          "top1_acc": 0.07644110172986984,
+          "top10_acc": 0.12895876169204712,
+          "top1_tanimoto": 0.31580325961112976,
+          "raw_hit_any": 0.14467987418174744,
+          "raw_hit_conversion": 0.5283464566929134
+        },
+        "set_transformer_fold1": {
+          "top1_acc": 0.07467532157897949,
+          "top10_acc": 0.12895876169204712,
+          "top1_tanimoto": 0.31495070457458496,
+          "raw_hit_any": 0.14467987418174744,
+          "raw_hit_conversion": 0.5161417322834646
+        }
+      }
+    },
+    "elapsed_sec": 564.0
+  }
+}
